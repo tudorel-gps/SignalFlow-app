@@ -1,0 +1,7 @@
+node_modules/
+client/node_modules/
+.env
+jobs.sqlite
+server/jobs.sqlite
+client/build/
+*.log
